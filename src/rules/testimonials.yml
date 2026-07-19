@@ -1,0 +1,34 @@
+category: Testimonials, endorsements, and reviews
+description: >
+  CAP Section 3.45-3.55. Testimonials must be genuine, permission-based, and
+  representative. Paid endorsements must be disclosed. Fake or incentivised
+  reviews are treated seriously by both ASA and CMA.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+
+rules:
+  - id: CAP-3.45
+    title: Testimonials must be genuine
+    summary: >
+      Testimonials must be held by the marketer with the endorser's permission
+      and must not be edited in a way that changes their meaning. Fake or
+      composite testimonials are a serious breach.
+    trigger_keywords: [testimonial, review, "customer says", "users say", "5-star"]
+    examples: |
+      Real customers, real reviews — when the reviews are fabricated or incentivised without disclosure.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: high
+
+  - id: CAP-3.47
+    title: Paid endorsements must be labelled
+    summary: >
+      Any endorsement paid for in cash or in kind (including free products,
+      commission, or discount codes) must be clearly identified as an ad.
+      "#ad", "#sponsored", "Paid partnership" must be prominent at the start of
+      the content.
+    trigger_keywords: [influencer, sponsored, gifted, affiliate, "use my code"]
+    examples: |
+      Loving my new trainers! — posted by an influencer paid to say so, without #ad.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: high

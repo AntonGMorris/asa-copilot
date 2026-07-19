@@ -1,0 +1,49 @@
+category: Health and beauty claims
+description: >
+  CAP Section 12. Health, medicinal, and beauty claims are strictly regulated.
+  Extra restrictions apply to prescription medicines, weight loss, and cosmetic
+  procedures.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/12.html
+
+rules:
+  - id: CAP-12.1
+    title: Substantiation for health claims
+    summary: >
+      Any health claim must be backed by robust, verifiable evidence — usually
+      published clinical trials. Testimonials and anecdotes do not substitute.
+      MHRA / EFSA / NHS guidance often overrides marketer preference.
+    trigger_keywords: ["clinically proven", "doctor recommended", cures, treats, prevents, "reduces risk"]
+    examples: |
+      Clinically proven to reduce cholesterol — without published trial data.
+      Doctors recommend this cream for eczema — without a citable body of doctors.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/12.html
+    applicable_verticals: [health, general]
+    default_severity: high
+
+  - id: CAP-12.13
+    title: Weight-loss claims
+    summary: >
+      Weight-loss claims must include realistic expected outcomes, must not
+      target people with a healthy BMI, and cannot promise loss beyond safe
+      medical rates (~1kg/week) without medical supervision context.
+    trigger_keywords: ["lose weight", "drop pounds", slim, "kg in", weeks, diet]
+    examples: |
+      Lose 10kg in 2 weeks.
+      The tea that melts fat.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/12.html
+    applicable_verticals: [health]
+    default_severity: high
+
+  - id: CAP-12.20
+    title: Cosmetic procedures
+    summary: >
+      Ads for cosmetic surgery, fillers, and other invasive procedures cannot
+      be targeted at under-18s, cannot use before/after photos in ways that
+      trivialise the intervention, and must not appear on media aimed at
+      children.
+    trigger_keywords: [botox, fillers, "cosmetic surgery", transformation, "before and after"]
+    examples: |
+      Ready for your Christmas transformation? Book your fillers now.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/12.html
+    applicable_verticals: [health]
+    default_severity: high

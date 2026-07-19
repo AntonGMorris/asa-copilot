@@ -1,0 +1,66 @@
+{
+  "name": "@antonmorris/asa-copilot",
+  "version": "0.1.0",
+  "description": "Pre-publication UK marketing-copy check against the CAP Code. Paste ad/landing/email copy, get flagged phrases with specific rule citations and rewrite suggestions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Anton Morris",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AntonGMorris/asa-copilot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AntonGMorris/asa-copilot/issues"
+  },
+  "homepage": "https://github.com/AntonGMorris/asa-copilot#readme",
+  "keywords": [
+    "compliance",
+    "asa",
+    "cap-code",
+    "marketing",
+    "uk",
+    "advertising",
+    "ai",
+    "regulation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "asacopilot": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/copy-rules.mjs",
+    "dev": "tsx watch src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "yaml": "^2.5.0",
+    "@antonmorris/audit-log-llm": "github:AntonGMorris/audit-log-llm#main"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.17.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

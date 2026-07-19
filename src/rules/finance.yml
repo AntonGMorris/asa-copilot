@@ -1,0 +1,49 @@
+category: Financial services
+description: >
+  CAP Section 14 + FCA Handbook (FSMA-regulated marketing). Financial promotion
+  must be clear, fair, and not misleading — with additional risk-disclosure
+  requirements for investment, credit, and pension products.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/14.html
+
+rules:
+  - id: CAP-14.1
+    title: Clear, fair, and not misleading
+    summary: >
+      Financial promotions must give a balanced picture. Highlighting benefits
+      without proportionate prominence of the risks is a specific breach —
+      "your capital is at risk" or equivalent must be prominent for
+      investments.
+    trigger_keywords: [returns, invest, guaranteed, income, portfolio, "capital growth"]
+    examples: |
+      Earn 8% returns with our fund — without risk warning.
+      Guaranteed monthly income — without contractual basis + FCA regulation status.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/14.html
+    applicable_verticals: [finance]
+    default_severity: high
+
+  - id: CAP-14.5
+    title: Credit and lending
+    summary: >
+      Credit promotions must include the representative APR, must not target
+      vulnerable consumers, and must not glorify borrowing. Same-day / instant
+      approvals are scrutinised for pressure-selling language.
+    trigger_keywords: [APR, loan, credit, borrow, "cash today", "instant approval", "no credit check"]
+    examples: |
+      Cash in your account today, no credit check.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/14.html
+    applicable_verticals: [finance]
+    default_severity: high
+
+  - id: CAP-14.15
+    title: Cryptoasset promotions
+    summary: >
+      Cryptoasset marketing (post 2023 FCA financial-promotions regime) must
+      carry a specific risk warning, must not include incentives to invest,
+      and must state that cryptoassets are unregulated. Cooling-off periods
+      for new investors apply.
+    trigger_keywords: [crypto, bitcoin, ethereum, token, coin, DeFi, NFT, staking, yield]
+    examples: |
+      Get 12% staking yield — without the mandatory risk warning + regulatory status disclosure.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/14.html
+    applicable_verticals: [finance]
+    default_severity: high

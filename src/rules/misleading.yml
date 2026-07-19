@@ -1,0 +1,62 @@
+category: Misleading claims
+description: >
+  CAP Section 3. Marketing communications must not materially mislead — through
+  ambiguity, exaggeration, omission, or implication.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+
+rules:
+  - id: CAP-3.1
+    title: General prohibition on misleading claims
+    summary: >
+      Marketing must not materially mislead or be likely to do so. Applies to
+      any statement, implication, presentation, or omission that could affect a
+      reasonable consumer's decision.
+    trigger_keywords: [best, only, unique, guaranteed, no.1, exclusive]
+    examples: |
+      The UK's only 100% natural cleaning product.
+      We're the number one choice for freight in Wales.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: likely
+
+  - id: CAP-3.3
+    title: Misleading omissions
+    summary: >
+      Marketing must not omit material information a consumer needs to make an
+      informed decision. Includes hidden fees, restrictions, or limited-time
+      qualifiers presented in small print that reverses the headline claim.
+    trigger_keywords: [free, "from £", "up to", save, discount]
+    examples: |
+      "Broadband from £15/month" — without the required contract length / setup fee.
+      "Free trial" — without mentioning the auto-renewing subscription.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: likely
+
+  - id: CAP-3.7
+    title: Substantiation
+    summary: >
+      Before submitting a marketing communication, marketers must hold
+      documentary evidence to support claims that consumers are likely to see
+      as objective. Absolute claims (best, first, only, largest) need
+      particularly strong evidence.
+    trigger_keywords: [best, first, only, largest, guaranteed, proven, tested]
+    examples: |
+      Clinically proven to make you happier.
+      Voted the UK's best small hotel — with no citable source.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: high
+
+  - id: CAP-3.11
+    title: Qualification of claims
+    summary: >
+      Qualifications must be presented clearly and prominently — they cannot
+      contradict the headline claim, and cannot be hidden in small print or
+      buried at the end of a video.
+    trigger_keywords: [terms apply, T&Cs, small print, subject to, restrictions apply]
+    examples: |
+      Free next-day delivery — with the qualifier "on orders over £150" only in the footer.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: advisory

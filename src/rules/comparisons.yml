@@ -1,0 +1,30 @@
+category: Comparisons with identifiable competitors
+description: >
+  CAP Section 3.33-3.45. Comparative advertising is allowed but must be fair,
+  verifiable, and not denigrate competitors.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+
+rules:
+  - id: CAP-3.33
+    title: Comparisons must be like-for-like
+    summary: >
+      Comparisons must be against products/services meeting the same needs, use
+      the same measurement basis, and be verifiable by the reader.
+    trigger_keywords: [vs, versus, "compared to", "cheaper than", "faster than", "better than"]
+    examples: |
+      50% faster than the competition — without naming which competition or which speed measure.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: likely
+
+  - id: CAP-3.42
+    title: Denigration of competitors
+    summary: >
+      Marketing must not denigrate or discredit competitors. Comparisons should
+      be factual; personal or reputation-attacking language is a breach.
+    trigger_keywords: [inferior, knockoff, "don't be fooled", avoid]
+    examples: |
+      Unlike our inferior competitors, we actually care.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: high

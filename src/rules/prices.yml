@@ -1,0 +1,62 @@
+category: Prices, savings, and offers
+description: >
+  CAP Section 3.17-3.32. Pricing claims must be genuine, comparisons must be
+  fair, and scarcity/urgency claims must be true at the time the ad appears.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+
+rules:
+  - id: CAP-3.17
+    title: Price statements
+    summary: >
+      Quoted prices must include non-optional taxes, duties, fees, and charges
+      that apply to all or most buyers. VAT-inclusive pricing is required for
+      any offer aimed at consumers.
+    trigger_keywords: ["£", "+VAT", "ex VAT", "plus tax", from]
+    examples: |
+      £99 per month — when VAT + mandatory setup fee push the real cost to £142.
+      From £9.99 — with mandatory delivery fees not disclosed.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: likely
+
+  - id: CAP-3.24
+    title: Savings and 'was/now' claims
+    summary: >
+      "Was £X, now £Y" claims require the higher price to be a genuine,
+      recently-used price at which meaningful sales were made. Fake reference
+      prices to manufacture savings are a breach.
+    trigger_keywords: [was, now, RRP, "save £", "% off"]
+    examples: |
+      Was £299, now £99 — when the item never sold at £299 in meaningful volume.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: high
+
+  - id: CAP-3.28
+    title: Free claims
+    summary: >
+      "Free" means genuinely free — no unavoidable cost beyond delivery at
+      cost, or a nominal handling fee. If a purchase is required to unlock the
+      "free" item, the terms must be crystal-clear.
+    trigger_keywords: [free, gratis, "no cost", complimentary]
+    examples: |
+      Free coffee machine — that requires a £120 subscription first.
+      Free trial — that starts an auto-renewing paid plan without explicit consent.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: likely
+
+  - id: CAP-3.32
+    title: Availability and scarcity
+    summary: >
+      Claims about limited availability ("only 3 left", "sale ends midnight")
+      must be true at the time the ad appears and must not use false urgency
+      to pressure the consumer. Auto-refreshing "only N left" counters are
+      specifically called out.
+    trigger_keywords: [only, "left in stock", hurry, "ends soon", "last chance", "limited time"]
+    examples: |
+      Only 3 left in stock — when inventory is unlimited.
+      Sale ends midnight — when the same "ending" runs weekly.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/03.html
+    applicable_verticals: [general]
+    default_severity: advisory

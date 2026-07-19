@@ -1,0 +1,36 @@
+category: Environmental claims
+description: >
+  CAP Section 11 + specific ASA/CMA guidance on greenwashing (2021+ enforcement
+  push). Absolute claims like "carbon neutral", "eco-friendly", "sustainable"
+  require substantiation and scope disclosure.
+citation_root: https://www.asa.org.uk/advice-online/environmental-claims.html
+
+rules:
+  - id: CAP-11.1
+    title: Substantiation for environmental claims
+    summary: >
+      Environmental claims must be substantiated by the full life-cycle of the
+      product unless the ad clearly limits the scope. Vague absolutes
+      ("eco-friendly", "green", "planet-safe") without qualification are
+      typically found misleading.
+    trigger_keywords: [eco-friendly, green, sustainable, "carbon neutral", planet, natural, biodegradable]
+    examples: |
+      Our packaging is 100% eco-friendly — without life-cycle evidence.
+      The sustainable choice for your family — with no basis for comparison.
+    citation_url: https://www.asa.org.uk/advice-online/environmental-claims.html
+    applicable_verticals: [general]
+    default_severity: high
+
+  - id: CAP-11.4
+    title: Carbon neutral / net zero claims
+    summary: >
+      "Carbon neutral" and "net zero" claims must specify what the claim covers
+      (product, service, whole business), how it's achieved (real reductions
+      vs offsets), and the year by which it applies. Reliance on offsets
+      without disclosure is a specific breach.
+    trigger_keywords: ["carbon neutral", "net zero", "climate positive", offset]
+    examples: |
+      This product is carbon neutral — without clarifying via offsets vs actual reductions.
+    citation_url: https://www.asa.org.uk/advice-online/environmental-claims.html
+    applicable_verticals: [general]
+    default_severity: high

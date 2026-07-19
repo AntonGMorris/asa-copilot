@@ -1,0 +1,48 @@
+category: Gambling
+description: >
+  CAP Section 16 + Gambling Commission LCCP. Gambling ads must not glamorise,
+  target under-25s, portray gambling as a solution to financial or personal
+  problems, or promote loss-chasing behaviour.
+citation_root: https://www.asa.org.uk/type/non_broadcast/code_section/16.html
+
+rules:
+  - id: CAP-16.1
+    title: Gambling must not be portrayed as a solution
+    summary: >
+      Marketing must not present gambling as a way to solve financial problems,
+      relieve emotional distress, or as an alternative to employment.
+    trigger_keywords: ["win big", "get rich", escape, "cash prize", "guaranteed win"]
+    examples: |
+      Turn a bad day around with a spin.
+      Why work overtime? Win it here instead.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/16.html
+    applicable_verticals: [gambling]
+    default_severity: high
+
+  - id: CAP-16.3
+    title: No targeting under-25s
+    summary: >
+      Gambling ads (post-2022 CAP update) must not be likely to appeal
+      particularly to under-18s or to be attractive to under-25s. Cartoon
+      characters, referencing youth culture, or platforms with under-25
+      audiences are specific breaches.
+    trigger_keywords: [young, students, TikTok, gaming, esports, cartoon]
+    examples: |
+      The football tips app for the next generation.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/16.html
+    applicable_verticals: [gambling]
+    default_severity: high
+
+  - id: CAP-16.6
+    title: Free bets and promotional offers
+    summary: >
+      "Free bet" and welcome offers must have the qualifying conditions
+      (deposit, wagering multiple, minimum odds) presented as prominently as
+      the headline offer. Ambiguity between "free" and "conditional" is a
+      breach.
+    trigger_keywords: ["free bet", "welcome bonus", matched, deposit, wagering, rollover]
+    examples: |
+      £50 free bet when you sign up — with 30x wagering hidden in the footer.
+    citation_url: https://www.asa.org.uk/type/non_broadcast/code_section/16.html
+    applicable_verticals: [gambling]
+    default_severity: high
